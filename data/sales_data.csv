@@ -1,0 +1,25 @@
+Month,Region,Product,Units_Sold,Revenue,Target,Customer_Count,Returns,Expenses
+Jan,North,Analytics Pro,145,290000,270000,42,3,58000
+Jan,South,Analytics Pro,98,196000,200000,31,2,41200
+Jan,East,Data Suite,210,315000,300000,67,5,63000
+Jan,West,Data Suite,167,250500,240000,53,4,50100
+Feb,North,Analytics Pro,162,324000,290000,48,2,64800
+Feb,South,Analytics Pro,134,268000,220000,39,3,53600
+Feb,East,Data Suite,245,367500,320000,78,6,73500
+Feb,West,Data Suite,189,283500,260000,61,4,56700
+Mar,North,Analytics Pro,178,356000,310000,54,3,71200
+Mar,South,Analytics Pro,156,312000,250000,47,2,62400
+Mar,East,Data Suite,267,400500,350000,85,7,80100
+Mar,West,Data Suite,203,304500,280000,65,5,60900
+Apr,North,Analytics Pro,195,390000,330000,59,4,78000
+Apr,South,Analytics Pro,172,344000,270000,52,3,68800
+Apr,East,Data Suite,289,433500,370000,92,8,86700
+Apr,West,Data Suite,221,331500,300000,71,5,66300
+May,North,Analytics Pro,213,426000,350000,64,3,85200
+May,South,Analytics Pro,189,378000,290000,57,4,75600
+May,East,Data Suite,312,468000,390000,99,9,93600
+May,West,Data Suite,238,357000,320000,76,6,71400
+Jun,North,Analytics Pro,228,456000,370000,69,4,91200
+Jun,South,Analytics Pro,204,408000,310000,62,3,81600
+Jun,East,Data Suite,334,501000,410000,106,10,100200
+Jun,West,Data Suite,256,384000,340000,82,7,76800
